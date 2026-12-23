@@ -1,0 +1,20 @@
+menu "Environment station"
+config STATION_SSID
+    string "Wi-Fi SSID"
+    default ""
+config STATION_PASSWORD
+    string "Wi-Fi password"
+    default ""
+config STATION_BROKER
+    string "MQTT URI (isolated lab network)"
+    default ""
+config STATION_MQTT_USER
+    string "MQTT username"
+    default ""
+config STATION_MQTT_PASS
+    string "MQTT password"
+    default ""
+config STATION_ID
+    string "Unique device ID (letters, digits, dash)"
+    default "bench01"
+endmenu

@@ -1,0 +1,12 @@
+name: Protocol tests
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          gcc -std=c11 -Wall -Wextra -Werror -Icommon common/env.c tests/test_env.c -o /tmp/env-test
+          /tmp/env-test
